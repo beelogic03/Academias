@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T00:09:09Z",
+  "title": "Design System: NG Natación",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Azul de acción",
+        "canonical": "#075f94",
+        "tonalRamp": [
+          "oklch(15% 0.037 244)",
+          "oklch(25% 0.061 244)",
+          "oklch(37% 0.091 244)",
+          "oklch(49% 0.113 244)",
+          "oklch(61% 0.101 244)",
+          "oklch(73% 0.081 244)",
+          "oklch(85% 0.05 244)",
+          "oklch(95% 0.021 244)"
+        ]
+      },
+      "primary-foreground": {
+        "role": "primary",
+        "displayName": "Blanco sobre azul",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(37% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(73% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Azul de acción oscuro",
+        "canonical": "#064c79",
+        "tonalRamp": [
+          "oklch(15% 0.032 244.9)",
+          "oklch(25% 0.059 244.9)",
+          "oklch(37% 0.085 244.9)",
+          "oklch(49% 0.098 244.9)",
+          "oklch(61% 0.088 244.9)",
+          "oklch(73% 0.07 244.9)",
+          "oklch(85% 0.043 244.9)",
+          "oklch(95% 0.019 244.9)"
+        ]
+      },
+      "ring": {
+        "role": "primary",
+        "displayName": "Azul de foco",
+        "canonical": "#075f94",
+        "tonalRamp": [
+          "oklch(15% 0.037 244)",
+          "oklch(25% 0.061 244)",
+          "oklch(37% 0.091 244)",
+          "oklch(49% 0.113 244)",
+          "oklch(61% 0.101 244)",
+          "oklch(73% 0.081 244)",
+          "oklch(85% 0.05 244)",
+          "oklch(95% 0.021 244)"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Celeste de superficie",
+        "canonical": "#eaf5fa",
+        "tonalRamp": [
+          "oklch(15% 0.004 226.6)",
+          "oklch(25% 0.008 226.6)",
+          "oklch(37% 0.012 226.6)",
+          "oklch(49% 0.013 226.6)",
+          "oklch(61% 0.012 226.6)",
+          "oklch(73% 0.01 226.6)",
+          "oklch(85% 0.006 226.6)",
+          "oklch(95% 0.003 226.6)"
+        ]
+      },
+      "accent-foreground": {
+        "role": "secondary",
+        "displayName": "Azul de etiqueta",
+        "canonical": "#0a537e",
+        "tonalRamp": [
+          "oklch(15% 0.032 242.3)",
+          "oklch(25% 0.058 242.3)",
+          "oklch(37% 0.084 242.3)",
+          "oklch(49% 0.096 242.3)",
+          "oklch(61% 0.087 242.3)",
+          "oklch(73% 0.069 242.3)",
+          "oklch(85% 0.042 242.3)",
+          "oklch(95% 0.018 242.3)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(37% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(73% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Azul tinta",
+        "canonical": "#102840",
+        "tonalRamp": [
+          "oklch(15% 0.018 250.5)",
+          "oklch(25% 0.032 250.5)",
+          "oklch(37% 0.047 250.5)",
+          "oklch(49% 0.054 250.5)",
+          "oklch(61% 0.049 250.5)",
+          "oklch(73% 0.039 250.5)",
+          "oklch(85% 0.024 250.5)",
+          "oklch(95% 0.01 250.5)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Fondo neutro azulado",
+        "canonical": "#f4f8fa",
+        "tonalRamp": [
+          "oklch(15% 0.002 228.8)",
+          "oklch(25% 0.003 228.8)",
+          "oklch(37% 0.004 228.8)",
+          "oklch(49% 0.005 228.8)",
+          "oklch(61% 0.005 228.8)",
+          "oklch(73% 0.004 228.8)",
+          "oklch(85% 0.002 228.8)",
+          "oklch(95% 0.001 228.8)"
+        ]
+      },
+      "muted-foreground": {
+        "role": "neutral",
+        "displayName": "Texto secundario azulado",
+        "canonical": "#455d70",
+        "tonalRamp": [
+          "oklch(15% 0.014 242.6)",
+          "oklch(25% 0.025 242.6)",
+          "oklch(37% 0.037 242.6)",
+          "oklch(49% 0.042 242.6)",
+          "oklch(61% 0.038 242.6)",
+          "oklch(73% 0.031 242.6)",
+          "oklch(85% 0.019 242.6)",
+          "oklch(95% 0.008 242.6)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Línea de separación",
+        "canonical": "#d6e2e8",
+        "tonalRamp": [
+          "oklch(15% 0.005 229)",
+          "oklch(25% 0.009 229)",
+          "oklch(37% 0.013 229)",
+          "oklch(49% 0.015 229)",
+          "oklch(61% 0.014 229)",
+          "oklch(73% 0.011 229)",
+          "oklch(85% 0.007 229)",
+          "oklch(95% 0.003 229)"
+        ]
+      },
+      "input": {
+        "role": "neutral",
+        "displayName": "Contorno de campo",
+        "canonical": "#839eaf",
+        "tonalRamp": [
+          "oklch(15% 0.013 235.8)",
+          "oklch(25% 0.024 235.8)",
+          "oklch(37% 0.034 235.8)",
+          "oklch(49% 0.039 235.8)",
+          "oklch(61% 0.035 235.8)",
+          "oklch(73% 0.028 235.8)",
+          "oklch(85% 0.017 235.8)",
+          "oklch(95% 0.007 235.8)"
+        ]
+      },
+      "good": {
+        "role": "semantic",
+        "displayName": "Verde de confirmación",
+        "canonical": "#135e4d",
+        "tonalRamp": [
+          "oklch(15% 0.025 173.5)",
+          "oklch(25% 0.045 173.5)",
+          "oklch(37% 0.066 173.5)",
+          "oklch(49% 0.076 173.5)",
+          "oklch(61% 0.068 173.5)",
+          "oklch(73% 0.055 173.5)",
+          "oklch(85% 0.033 173.5)",
+          "oklch(95% 0.014 173.5)"
+        ]
+      },
+      "good-bg": {
+        "role": "semantic",
+        "displayName": "Verde claro de confirmación",
+        "canonical": "#e6f5ef",
+        "tonalRamp": [
+          "oklch(15% 0.006 170.1)",
+          "oklch(25% 0.011 170.1)",
+          "oklch(37% 0.015 170.1)",
+          "oklch(49% 0.018 170.1)",
+          "oklch(61% 0.016 170.1)",
+          "oklch(73% 0.013 170.1)",
+          "oklch(85% 0.008 170.1)",
+          "oklch(95% 0.003 170.1)"
+        ]
+      },
+      "destructive": {
+        "role": "semantic",
+        "displayName": "Rojo de error",
+        "canonical": "#a12c27",
+        "tonalRamp": [
+          "oklch(15% 0.051 27.2)",
+          "oklch(25% 0.092 27.2)",
+          "oklch(37% 0.134 27.2)",
+          "oklch(49% 0.154 27.2)",
+          "oklch(61% 0.139 27.2)",
+          "oklch(73% 0.111 27.2)",
+          "oklch(85% 0.068 27.2)",
+          "oklch(95% 0.024 27.2)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Titular de portada",
+        "purpose": "Titular principal sobre la foto de apertura."
+      },
+      "headline": {
+        "displayName": "Título de página",
+        "purpose": "Encabezados principales de sede, cuenta y matrícula."
+      },
+      "title": {
+        "displayName": "Título de sección",
+        "purpose": "Encabezados de sección y base de los títulos de panel."
+      },
+      "subtitle": {
+        "displayName": "Subtítulo",
+        "purpose": "Encabezados de grupos de contenido y fichas."
+      },
+      "body": {
+        "displayName": "Texto de lectura",
+        "purpose": "Base de la interfaz, introducciones y texto corrido."
+      },
+      "label": {
+        "displayName": "Etiqueta de campo",
+        "purpose": "Etiqueta persistente encima del control."
+      },
+      "button": {
+        "displayName": "Botón",
+        "purpose": "Texto de la acción en el tamaño estándar."
+      },
+      "button-compact": {
+        "displayName": "Botón compacto",
+        "purpose": "Texto de la acción en filas de horario o al editar el perfil."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "color-transition",
+        "value": "150ms ease",
+        "purpose": "Cambios de fondo, borde y texto en los botones; cambio de fondo en los enlaces de sede y de historia."
+      },
+      {
+        "name": "reduced-motion-duration",
+        "value": "0.01ms",
+        "purpose": "Duración CSS de transiciones y animaciones con movimiento reducido; el desplazamiento CSS queda en auto."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "medium",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "680px"
+      },
+      {
+        "name": "narrow",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal de un formulario o bloque, como consultar horarios.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Ver horarios <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3rem; padding: 0.61rem 1.1rem; border: 1px solid transparent; border-radius: 0.5rem; background: var(--primary, #075f94); color: var(--primary-foreground, #fff); font: 740 1rem/1.25 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); text-align: center; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-primary svg { width: 1.12rem; height: 1.12rem; flex: none; stroke-width: 1.8; } .ds-btn-primary:hover { background: var(--primary-hover, #064c79); } .ds-btn-primary:focus-visible { outline: 3px solid var(--ring, #075f94); outline-offset: 4px; } .ds-btn-primary:active:not(:hover) { background: var(--primary, #075f94); } .ds-btn-primary:disabled { opacity: 0.55; pointer-events: none; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-btn-primary { transition-duration: 0.01ms !important; } }"
+    },
+    {
+      "name": "Botón delineado",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Acción secundaria sobre blanco; el tamaño compacto se usa en las filas de horario.",
+      "html": "<a class=\"ds-btn-outline ds-btn-compact\" href=\"/matricula\" aria-label=\"Elegir martes, 4:00 p. m.\">Elegir <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-outline { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3rem; padding: 0.61rem 1.1rem; border: 1px solid var(--border, #d6e2e8); border-radius: 0.5rem; background: var(--background, #fff); color: var(--primary, #075f94); font: 740 1rem/1.25 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); text-align: center; text-decoration: none; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-outline.ds-btn-compact { min-height: 2.65rem; padding: 0.49rem 0.85rem; font-size: 0.9rem; } .ds-btn-outline svg { width: 1.12rem; height: 1.12rem; flex: none; stroke-width: 1.8; } .ds-btn-outline:hover { background: var(--secondary, #eaf5fa); border-color: var(--input, #839eaf); } .ds-btn-outline:focus-visible { outline: 3px solid var(--ring, #075f94); outline-offset: 4px; } .ds-btn-outline:active:not(:hover) { background: var(--background, #fff); } .ds-btn-outline:disabled { opacity: 0.55; pointer-events: none; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-btn-outline { transition-duration: 0.01ms !important; } }"
+    },
+    {
+      "name": "Botón blanco sobre foto",
+      "kind": "button",
+      "refersTo": "button-white",
+      "description": "Acción principal de portada en blanco, mostrada sobre el color de respaldo de la foto.",
+      "html": "<div class=\"ds-photo-context\"><a class=\"ds-btn-white\" href=\"/#clases\">Ver clases <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg></a></div>",
+      "css": ".ds-photo-context { display: inline-flex; padding: 0.7rem; background: #0c3856; } .ds-btn-white { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.18rem; padding: 0.61rem 1.1rem; border: 1px solid transparent; border-radius: 0.5rem; background: #fff; color: var(--primary, #075f94); font: 740 1rem/1.25 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); text-align: center; text-decoration: none; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-white svg { width: 1.12rem; height: 1.12rem; flex: none; stroke-width: 1.8; } .ds-btn-white:hover { background: #eaf5fa; } .ds-btn-white:focus-visible { outline: 3px solid #fff; outline-offset: 4px; } .ds-btn-white:active:not(:hover) { background: #fff; } .ds-btn-white:disabled { opacity: 0.55; pointer-events: none; cursor: not-allowed; } @media (max-width: 680px) { .ds-btn-white { min-height: 2.78rem; padding-inline: 0.88rem; font-size: 0.91rem; } } @media (prefers-reduced-motion: reduce) { .ds-btn-white { transition-duration: 0.01ms !important; } }"
+    },
+    {
+      "name": "Botón translúcido sobre foto",
+      "kind": "button",
+      "refersTo": "button-on-image",
+      "description": "Acción secundaria de portada con fondo tinta translúcido y borde claro.",
+      "html": "<div class=\"ds-photo-context\"><a class=\"ds-btn-on-image\" href=\"/#conoce-ng\">Conocé NG</a></div>",
+      "css": ".ds-photo-context { display: inline-flex; padding: 0.7rem; background: #0c3856; } .ds-btn-on-image { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3.18rem; padding: 0.61rem 1.1rem; border: 1px solid #e4f4fac0; border-radius: 0.5rem; background: #10284066; color: #fff; font: 740 1rem/1.25 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); text-align: center; text-decoration: none; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-on-image:hover { background: #102840; border-color: #fff; } .ds-btn-on-image:focus-visible { outline: 3px solid #fff; outline-offset: 4px; } .ds-btn-on-image:active:not(:hover) { background: #10284066; } .ds-btn-on-image:disabled { opacity: 0.55; pointer-events: none; cursor: not-allowed; } @media (max-width: 680px) { .ds-btn-on-image { min-height: 2.78rem; padding-inline: 0.88rem; font-size: 0.91rem; } } @media (prefers-reduced-motion: reduce) { .ds-btn-on-image { transition-duration: 0.01ms !important; } }"
+    },
+    {
+      "name": "Botón sin fondo",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Variante sin fondo en reposo; existe en Button, pero no se instancia en las vistas actuales.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Acción discreta</button>",
+      "css": ".ds-btn-ghost { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3rem; padding: 0.61rem 1.1rem; border: 1px solid transparent; border-radius: 0.5rem; background: transparent; color: var(--primary, #075f94); font: 740 1rem/1.25 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); text-align: center; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-ghost:hover { background: var(--secondary, #eaf5fa); } .ds-btn-ghost:focus-visible { outline: 3px solid var(--ring, #075f94); outline-offset: 4px; } .ds-btn-ghost:active:not(:hover) { background: transparent; } .ds-btn-ghost:disabled { opacity: 0.55; pointer-events: none; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-btn-ghost { transition-duration: 0.01ms !important; } }"
+    },
+    {
+      "name": "Campo con etiqueta",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Selector nativo con etiqueta persistente arriba y chevrón decorativo.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-curso\">Filtrar por curso</label><div class=\"ds-select-control\"><select id=\"ds-curso\"><option>Iniciación infantil</option><option>Iniciación para adultos</option><option>Técnica de nado</option></select><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></div></div>",
+      "css": ".ds-field { min-width: 0; color: var(--foreground, #102840); font: 500 1rem/1.5 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); } .ds-field label { display: block; margin-bottom: 0.3rem; font-size: 0.9rem; font-weight: 740; } .ds-select-control { position: relative; } .ds-field select { box-sizing: border-box; width: 100%; min-width: 0; height: 3rem; padding: 0.5rem 2.3rem 0.5rem 0.76rem; appearance: none; text-overflow: ellipsis; background: var(--background, #fff); border: 1px solid var(--input, #839eaf); border-radius: 0.5rem; color: inherit; font: inherit; font-weight: 600; cursor: pointer; } .ds-field select:hover { border-color: var(--primary, #075f94); } .ds-field select:focus-visible { outline: 3px solid var(--ring, #075f94); outline-offset: 4px; } .ds-field select:active:not(:hover) { border-color: var(--input, #839eaf); } .ds-select-control > svg { position: absolute; pointer-events: none; right: 0.85rem; top: 50%; transform: translateY(-50%); width: 1.12rem; height: 1.12rem; stroke-width: 1.8; color: var(--primary, #075f94); }"
+    },
+    {
+      "name": "Cabecera pública",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Nombre tipográfico, navegación con ubicación actual y enlace a la cuenta familiar.",
+      "html": "<header class=\"ds-masthead\"><a class=\"ds-name\" href=\"/\" aria-label=\"NG Natación, inicio\">NG Natación</a><nav class=\"ds-nav\" aria-label=\"Navegación principal\"><a href=\"/\" aria-current=\"page\">Inicio</a><a href=\"/#clases\">Clases</a><a href=\"/sedes/guapiles\">Sedes</a><a href=\"/#conoce-ng\">Conocé NG</a></nav><a class=\"ds-account\" href=\"/familia\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 21a8 8 0 0 0-16 0M17 8a5 5 0 1 1-10 0 5 5 0 0 1 10 0Z\"/></svg>Mi cuenta</a></header>",
+      "css": ".ds-masthead { box-sizing: border-box; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 5rem; gap: 1rem; background: #fff; color: var(--foreground, #102840); font: 500 1rem/1.5 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); } .ds-masthead a { color: inherit; text-decoration: none; } .ds-name { width: fit-content; font-size: 1.58rem; letter-spacing: -0.039em; line-height: 1.1; font-weight: 790; } .ds-nav { display: flex; align-self: stretch; align-items: stretch; gap: clamp(1rem, 3vw, 2.35rem); font-weight: 650; } .ds-nav a { position: relative; display: flex; align-items: center; min-height: 2.75rem; white-space: nowrap; } .ds-nav a:hover, .ds-nav a[aria-current] { color: var(--primary, #075f94); } .ds-nav a[aria-current]::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: var(--primary, #075f94); } .ds-masthead .ds-account { box-sizing: border-box; justify-self: end; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; gap: 0.55rem; min-height: 3rem; padding: 0.61rem 1.1rem; border: 1px solid var(--border, #d6e2e8); border-radius: 0.5rem; background: var(--background, #fff); color: var(--primary, #075f94); font-weight: 740; line-height: 1.25; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-account svg { width: 1.12rem; height: 1.12rem; flex: none; stroke-width: 1.8; } .ds-masthead .ds-account:hover { background: var(--secondary, #eaf5fa); border-color: var(--input, #839eaf); } .ds-masthead a:focus-visible { outline: 3px solid var(--ring, #075f94); outline-offset: 4px; } .ds-account:active:not(:hover) { background: var(--background, #fff); } @media (max-width: 900px) { .ds-masthead { gap: 0.55rem; } .ds-nav { gap: 1rem; font-size: 0.92rem; } } @media (max-width: 680px) { .ds-masthead { grid-template-columns: minmax(0, 1fr) auto; gap: 0; padding-top: 0.56rem; } .ds-name { font-size: 1.39rem; } .ds-masthead .ds-account { grid-column: 2; grid-row: 1; min-height: 2.55rem; font-size: 0.87rem; padding-inline: 0.7rem; } .ds-nav { grid-row: 2; grid-column: 1 / -1; justify-content: space-between; gap: 0.65rem; font-size: 0.88rem; } } @media (max-width: 360px) { .ds-nav { gap: 0.35rem; font-size: 0.83rem; } } @media (prefers-reduced-motion: reduce) { .ds-masthead .ds-account { transition-duration: 0.01ms !important; } }"
+    },
+    {
+      "name": "Etiquetas de demo y de estado",
+      "kind": "chip",
+      "refersTo": "seat-status",
+      "description": "Cápsulas no interactivas que distinguen contenido de ejemplo, cupos libres y horarios llenos.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-demo-label\">Cupos de ejemplo</span><span class=\"ds-seat-status\">4 cupos libres</span><span class=\"ds-seat-status ds-seat-full\">Sin cupo</span></div>",
+      "css": ".ds-badges { display: flex; align-items: center; flex-wrap: wrap; gap: 0.65rem; font: 500 1rem/1.5 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); } .ds-demo-label, .ds-seat-status { box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; } .ds-demo-label { flex: none; min-height: 1.8rem; padding: 0.3rem 0.75rem; background: var(--secondary, #eaf5fa); color: var(--accent-foreground, #0a537e); font-size: 0.79rem; font-weight: 720; } .ds-seat-status { width: fit-content; min-height: 1.7rem; padding: 0.25rem 0.65rem; background: var(--good-bg, #e6f5ef); color: var(--good, #135e4d); font-size: 0.8rem; font-weight: 730; } .ds-seat-status.ds-seat-full { background: var(--muted, #f4f8fa); color: var(--muted-foreground, #455d70); }"
+    },
+    {
+      "name": "Ficha de matrícula",
+      "kind": "card",
+      "refersTo": "enrollment-record",
+      "description": "Registro familiar no interactivo con curso, estado, horarios y datos del paquete de ejemplo.",
+      "html": "<article class=\"ds-record\" aria-label=\"Matrícula de ejemplo\"><header class=\"ds-record-title\"><div><h3>Iniciación infantil</h3><p>Guápiles · Una clase por semana</p></div><span class=\"ds-record-label\">Antes de la primera clase</span></header><ul class=\"ds-record-slots\"><li><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 2v4m8-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 4h.01m4 0h.01m4 0h.01M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z\"/></svg>Martes, 4:00 p. m.</li></ul><dl class=\"ds-record-facts\"><div><dt>Importe del paquete</dt><dd>₡15.000 / mes</dd></div><div><dt>Primera asistencia</dt><dd>Por registrar</dd></div><div><dt>Mensualidad</dt><dd>Aún no inicia</dd></div></dl><p class=\"ds-record-note\">La mensualidad empieza con la primera asistencia. Esta demo no cobra ni guarda una reserva real.</p></article>",
+      "css": ".ds-record { box-sizing: border-box; padding: 1rem; border: 1px solid var(--border, #d6e2e8); border-radius: 0.6rem; background: var(--background, #fff); color: var(--foreground, #102840); font: 500 1rem/1.5 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); } .ds-record-title { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; } .ds-record-title > div { min-width: 0; overflow-wrap: anywhere; } .ds-record-title h3 { margin: 0; font-size: 1.18rem; font-weight: 760; line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; } .ds-record-title p { margin: 0.28rem 0 0; color: var(--muted-foreground, #455d70); } .ds-record-label { box-sizing: border-box; display: inline-flex; align-items: center; align-self: flex-start; flex: none; min-height: 1.8rem; padding: 0.3rem 0.75rem; border-radius: 999px; background: var(--secondary, #eaf5fa); color: var(--accent-foreground, #0a537e); font-size: 0.79rem; font-weight: 720; } .ds-record-slots { display: flex; gap: 0.5rem 1rem; flex-wrap: wrap; margin: 0.9rem 0 0; padding: 0; list-style: none; } .ds-record-slots li { display: flex; align-items: center; gap: 0.42rem; font-weight: 690; color: var(--accent-foreground, #0a537e); } .ds-record-slots svg { width: 1.12rem; height: 1.12rem; flex: none; stroke-width: 1.8; } .ds-record-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin: 1rem 0 0; } .ds-record-facts div { border-top: 1px solid var(--border, #d6e2e8); padding-top: 0.68rem; } .ds-record-facts dt { color: var(--muted-foreground, #455d70); font-size: 0.84rem; } .ds-record-facts dd { margin: 0; font-weight: 740; overflow-wrap: anywhere; } .ds-record-note { margin: 0.8rem 0 0; font-size: 0.89rem; color: var(--muted-foreground, #455d70); } @media (max-width: 680px) { .ds-record-title { flex-wrap: wrap; } .ds-record-facts { grid-template-columns: 1fr; gap: 0.5rem; } }"
+    },
+    {
+      "name": "Buscador de clases",
+      "kind": "custom",
+      "refersTo": "finder",
+      "description": "Dos selectores y una acción de búsqueda en una banda celeste que se apila en móvil.",
+      "html": "<form class=\"ds-finder\"><div class=\"ds-finder-field\"><label for=\"ds-finder-sede\">Sede</label><div class=\"ds-finder-select\"><select id=\"ds-finder-sede\"><option>Guápiles</option><option>Siquirres</option><option>Cariari</option></select><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></div></div><div class=\"ds-finder-field\"><label for=\"ds-finder-curso\">Curso</label><div class=\"ds-finder-select\"><select id=\"ds-finder-curso\"><option>Iniciación infantil</option><option>Iniciación para adultos</option><option>Técnica de nado</option></select><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></div></div><button class=\"ds-finder-search\" type=\"submit\">Ver horarios <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg></button></form>",
+      "css": ".ds-finder { box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(10rem, 12rem); align-items: end; gap: 1rem; padding: 1rem 1.2rem; border-radius: 0.75rem; background: var(--secondary, #eaf5fa); color: var(--foreground, #102840); font: 500 1rem/1.5 var(--font-sans, \"DM Sans Variable\", \"Segoe UI\", sans-serif); } .ds-finder-field { min-width: 0; } .ds-finder-field label { display: block; margin-bottom: 0.3rem; font-size: 0.9rem; font-weight: 740; } .ds-finder-select { position: relative; } .ds-finder-field select { box-sizing: border-box; width: 100%; min-width: 0; height: 3rem; padding: 0.5rem 2.3rem 0.5rem 0.76rem; appearance: none; text-overflow: ellipsis; background: var(--background, #fff); border: 1px solid var(--input, #839eaf); border-radius: 0.5rem; color: inherit; font: inherit; font-weight: 600; cursor: pointer; } .ds-finder svg { width: 1.12rem; height: 1.12rem; flex: none; stroke-width: 1.8; } .ds-finder-select > svg { position: absolute; pointer-events: none; right: 0.85rem; top: 50%; transform: translateY(-50%); color: var(--primary, #075f94); } .ds-finder-search { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3rem; padding: 0.61rem 1.1rem; border: 1px solid transparent; border-radius: 0.5rem; background: var(--primary, #075f94); color: var(--primary-foreground, #fff); font: inherit; font-weight: 740; line-height: 1.25; text-align: center; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-finder-field select:hover { border-color: var(--primary, #075f94); } .ds-finder-search:hover { background: var(--primary-hover, #064c79); } .ds-finder :is(select, button):focus-visible { outline: 3px solid var(--ring, #075f94); outline-offset: 4px; } .ds-finder-field select:active:not(:hover) { border-color: var(--input, #839eaf); } .ds-finder-search:active:not(:hover) { background: var(--primary, #075f94); } .ds-finder-search:disabled { opacity: 0.55; pointer-events: none; cursor: not-allowed; } @media (max-width: 680px) { .ds-finder { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; padding: 0.9rem; } } @media (prefers-reduced-motion: reduce) { .ds-finder-search { transition-duration: 0.01ms !important; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Estilo clásico",
+    "overview": "La web pública y el portal familiar comparten superficies blancas y celestes, texto azul tinta y controles fáciles de reconocer. La fotografía de natación aporta el turquesa a las vistas públicas; en el portal, el espacio y los bordes ordenan los datos sin usar imágenes de fondo.\n\nAqua-Tots, Goldfish Swim School y British Swim School se tomaron como referencias de claridad y cuidado visual, no como fuentes de identidad, recursos ni textos. «NG Natación» se presenta como nombre tipográfico, no como logotipo oficial. Los datos y las fotos de la demostración se distinguen de la información confirmada.",
+    "keyCharacteristics": [
+      "Fotografía de natación identificada como ilustrativa.",
+      "Azul de acción sobre blanco y celeste, con texto azul tinta.",
+      "Controles rectangulares redondeados y separadores finos.",
+      "Estados con texto y foco de teclado visible."
+    ],
+    "rules": [
+      {
+        "name": "The Azul de acción Rule",
+        "body": "En los controles, reservá el azul sólido para la acción principal y usá un contorno para la alternativa sobre blanco. Sobre fotografía, usá las variantes blanca y translúcida del botón con foco blanco.",
+        "section": "colors"
+      },
+      {
+        "name": "The Capas por tono Rule",
+        "body": "Separá paneles y filas con el cambio de superficie o con una línea de 1px, sin convertir cada grupo de datos en una tarjeta elevada.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do — Usá un contorno de foco de 3px, separado 4px en los controles y 2px en las filas de elección. Usá blanco para el foco sobre la fotografía.",
+      "Do — Acompañá con texto visible el verde de confirmación, el neutro de «Sin cupo» y el rojo de error.",
+      "Do — Mantené visibles las etiquetas de campo y las indicaciones de que los datos y las fotos son ilustrativos. Para publicar, usá imágenes autorizadas y conservá sus créditos."
+    ],
+    "donts": [
+      "Don't — No uses el radio de cápsula de 999px para botones o campos: corresponde a etiquetas de estado.",
+      "Don't — No agregués sombra de caja a los paneles para marcar jerarquía; usá el fondo diferenciado y los bordes de 1px ya presentes.",
+      "Don't — No copies la identidad de las referencias ni presentes imágenes, precios, cupos o matrículas de la demo como información oficial."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "ed742eb6ed7655fbf57ec8f308b067a6d9e5c7ad8e980e224cb6b9fe08ea032d"
+  }
+}
